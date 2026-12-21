@@ -51,6 +51,7 @@ const render = async (name, svg) => writeFileSync(root + 'assets/' + name, await
 {
   const rows = [
     ['ImageScript', 'zero-dependency image manipulation in pure typescript'],
+    ['bootlatch', 'remote unlock for encrypted Linux machines'],
     ['pxlAPI', 'HTTP API for image effects, face filters & format conversion'],
     ['coinop', 'arcade cabinet running on a raspberry pi'],
     ['bichael', 'geofenced motorcycle auto-unlocking & trip reporting'],
